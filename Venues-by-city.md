@@ -1,7 +1,6 @@
-Here you find some venue configurations by city to get you started.
-1. Download those that interest you and 
-2. 📥 Import them in FOMOcal via the 🏟 Venues menu ⋮
-from the `.json` file in you Downloads folder.
+Here are some venue configurations by city to get you started.
+1. Download those that interest you and
+2. 📥 Import them in FOMOcal via the 🏟 Venues menu ⋮ from the `.json` file in you Downloads folder.
 
 * [Bremen, DE](https://github.com/user-attachments/files/29714490/Bremen.json)
 * [Dresden, DE](https://github.com/user-attachments/files/29714492/Dresden.json)
