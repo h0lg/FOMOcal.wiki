@@ -8,7 +8,7 @@ You can 📥 import them into FOMOcal via the 🏟 venues menu ⋮ _either_
 
 * [Bremen, DE](https://github.com/user-attachments/files/29714490/Bremen.json)
 * [Dresden, DE](https://github.com/user-attachments/files/29714492/Dresden.json)
-* [Hamburg + Harburg, DE](https://github.com/user-attachments/files/29714493/Hamburg.%2B.Harburg.json)
+* [Hamburg + Harburg, DE](https://github.com/user-attachments/files/30243978/Hamburg.%2B.Harburg.json)
 * [Kiel, DE](https://github.com/user-attachments/files/29714495/Kiel.json)
 * [Münster, DE](https://github.com/user-attachments/files/29714496/Munster.json)
 * [Neubrandenburg, DE](https://github.com/user-attachments/files/29714497/Neubrandenburg.json)
